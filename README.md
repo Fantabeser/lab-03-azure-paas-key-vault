@@ -3,7 +3,7 @@
 **Azure SQL Database · Azure Key Vault · Managed Identity · Azure RBAC · Azure Monitor**
 
 ### 🎥 Watch me build this lab!
-👉 [Watch the video walkthrough on Loom](PASTE-LOOM-LINK-HERE)
+👉 [Watch the video walkthrough on Loom]([PASTE-LOOM-LINK-HERE](https://www.loom.com/share/6bd74694a70e4bd9abf3ba2a2a575464))
 
 | | |
 |---|---|
